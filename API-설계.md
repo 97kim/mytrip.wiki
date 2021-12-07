@@ -6,6 +6,6 @@
 `GET | /reivew/{sort}` -> `GET | /reivew?sort={type}`
 
 ## bookmark
-`POST | /nearspot/bookmark`, `POST | /theme/bookmark` -> `POST | /bookmark/{contentId}` 하나로 묶기 <br>
-`GET | /theme/bookmark`, `GET | /nearspot/bookmark` -> `GET | /bookmarks?sort={type}`
+`POST | /nearspot/bookmark`, `POST | /theme/bookmark` -> `POST | /bookmark/{contentId}` <br>
+`GET | /theme/bookmark`, `GET | /nearspot/bookmark` -> `GET | /bookmarks?sort={type}` <br>
 `GET | /theme/bookmark/{contentId}`, `GET | /nearspot/bookmark/{contentId}` -> `GET | /bookmark/{contentId}`
