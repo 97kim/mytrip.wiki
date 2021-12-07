@@ -1,7 +1,7 @@
-`GET /review/{reviewId}` <br>
+`GET /reviews/{reviewId}` <br>
 `POST| /review` <br>
-`PUT | /review/{reviewId}` <br>
-`DELETE | /review/{reviewId}` <br>
+`PUT | /reviews/{reviewId}` <br>
+`DELETE | /reviews/{reviewId}` <br>
 <br>
 `GET | /reivew/{sort}` -> `GET | /reivew?sort={type}`
 
