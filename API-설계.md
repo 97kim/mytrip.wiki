@@ -3,7 +3,7 @@
 `PUT | /review/{reviewId}` <br>
 `DELETE | /review/{reviewId}` <br>
 <br>
-`GET | /reivew?sort={type}`
+`GET | /reivew/{sort}` -> `GET | /reivew?sort={type}`
 
 ## bookmark
 `POST | /nearspot/bookmark`, `POST | /theme/bookmark` -> `POST | /bookmark` 하나로 묶기 <br>
