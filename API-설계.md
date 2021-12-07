@@ -4,3 +4,7 @@
 `DELETE | /review/{reviewId}` <br>
 <br>
 `GET | /reivew?sort={type}`
+
+## bookmark
+`POST | /nearspot/bookmark`, `POST | /theme/bookmark` -> `POST | /bookmark` 하나로 묶기 <br>
+`GET | /theme/bookmark/{contentId}`, `GET | /nearspot/bookmark/{contentId}` -> `GET | /bookmark/{contentId}`
