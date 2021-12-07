@@ -3,7 +3,7 @@
 `PUT | /reviews/{reviewId}` <br>
 `DELETE | /reviews/{reviewId}` <br>
 <br>
-`GET | /reivew/{sort}` -> `GET | /reivew?sort={type}`
+`GET | /reivews/{sort}` -> `GET | /reivews?sort={type}`
 
 ## bookmark
 `POST | /nearspot/bookmark`, `POST | /theme/bookmark` -> `POST | nearspots/{contentId}/bookmark`, `POST | themes/{contentId}/bookmark` <br>
