@@ -148,7 +148,7 @@ Response
 ***
 
 ### POST `/review`
-- 리뷰 작성
+- 리뷰 생성
 - 로그인 필요 <br>
 
 Request
@@ -334,3 +334,116 @@ Response
 ```
 
 ***
+### GET `/reviews/{reviewId}/comments`
+- 댓글 조회
+
+Request `X`
+
+Response
+
+```
+200 OK
+```
+```
+[
+    {
+        "createdAt": "2021-12-08T23:29:17.176",
+        "modifiedAt": "2021-12-08T23:29:17.176",
+        "id": 42,
+        "comment": "무플 방지",
+        "user": {
+            "createdAt": "2021-12-08T15:15:25.399",
+            "modifiedAt": "2021-12-08T21:36:40.149",
+            "id": 1,
+            "username": "testuser",
+            "nickname": "hello",
+            "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+        }
+    },
+    ...
+]
+```
+
+***
+
+### POST `/reviews/{reviewId}/comment`
+- 댓글 생성
+- 로그인 필요
+
+Request
+
+```
+{
+    "comment": "댓글 달아보자"
+}
+```
+
+Response
+```
+200 OK
+```
+```
+{
+    "createdAt": "2021-12-08T23:37:53.095",
+    "modifiedAt": "2021-12-08T23:37:53.095",
+    "id": 44,
+    "comment": "댓글 달아보자",
+    "user": {
+        "createdAt": "2021-12-08T15:15:25.399",
+        "modifiedAt": "2021-12-08T21:36:40.149",
+        "id": 1,
+        "username": "testuser",
+        "nickname": "hello",
+        "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+    }
+}
+```
+
+***
+
+### PUT `/reviews/{reviewId}/comments/{commentId}`
+- 댓글 수정
+- 로그인 필요
+
+Request
+
+```
+{
+    "comment": "댓글 수정해보자"
+}
+```
+
+Response
+```
+200 OK
+```
+```
+{
+    "createdAt": "2021-12-08T23:37:53.095",
+    "modifiedAt": "2021-12-09T00:08:37.562",
+    "id": 44,
+    "comment": "댓글 수정해보자",
+    "user": {
+        "createdAt": "2021-12-08T15:15:25.399",
+        "modifiedAt": "2021-12-08T21:36:40.149",
+        "id": 1,
+        "username": "testuser",
+        "nickname": "hello",
+        "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+    }
+}
+```
+
+***
+
+### DELETE `/reviews/{reviewId}/comment/{commentId}`
+- 댓글 삭제
+- 로그인 필요
+
+Request `X`
+
+Response
+
+```
+200 OK
+```
