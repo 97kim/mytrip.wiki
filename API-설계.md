@@ -100,3 +100,47 @@ Response
     "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
 }
 ```
+
+***
+
+### GET `/reviews?sort={sort}`
+- 리뷰 리스트 조회 <br>
+
+Request
+`X`
+
+Response
+```
+200 OK
+```
+```
+[
+    {
+        "createdAt": "2021-12-08T19:54:22.337",
+        "modifiedAt": "2021-12-08T22:02:30.638",
+        "id": 15,
+        "title": "아침 공기 좋네요",
+        "place": "지리산",
+        "review": "아침부터 등산하니 좋다!",
+        "reviewImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/reviewImg/1aa44564-7a26-402b-97c6-ae0de0f625e2testimg.jpeg",
+        "likeCnt": 1,
+        "user": {
+            "createdAt": "2021-12-08T15:15:25.399",
+            "modifiedAt": "2021-12-08T21:36:40.149",
+            "id": 1,
+            "username": "testuser",
+            "nickname": "hello",
+            "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+        },
+        "comments": [],
+        "userReviewLikes": [
+            {
+                "createdAt": "2021-12-08T22:02:30.615",
+                "modifiedAt": "2021-12-08T22:02:30.615",
+                "id": 18
+            }
+        ]
+    },
+    ...
+]
+```
