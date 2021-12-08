@@ -11,6 +11,7 @@ Request
 ```
 
 Response
+
 ```
 200 OK
 ```
@@ -30,11 +31,12 @@ Request
 
 ```
 {
-    "username": "newuser", // string
-    "password": "new123"   // string
+    "username": "newuser",
+    "password": "new123"
 }
 ```
 Response
+
 ```
 200 OK
 ```
@@ -46,4 +48,25 @@ Response
 ```
 
 ***
+
+### POST `/signup/check`
+- 회원가입 시 아이디 유효성 검사 <br>
+
+Request
+
+```
+{
+    "username": "testuser"
+}
+```
+
+Response
+```
+200 OK
+```
+```
+{
+    "exists": true // or false
+}
+```
 
