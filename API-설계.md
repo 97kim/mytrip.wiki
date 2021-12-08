@@ -71,6 +71,8 @@ Response
 }
 ```
 
+***
+
 ### POST `/profile`
 - 프로필 설정
 - 로그인 필요 <br>
