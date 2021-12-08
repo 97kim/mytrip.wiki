@@ -381,7 +381,7 @@ Request
 
 ```
 {
-    "comment": "댓글 달아보자"
+    "comment": "댓글 달아보자" // require
 }
 ```
 
@@ -416,7 +416,7 @@ Request
 
 ```
 {
-    "comment": "댓글 수정해보자"
+    "comment": "댓글 수정해보자" // require
 }
 ```
 
