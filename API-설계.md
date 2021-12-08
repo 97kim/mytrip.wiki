@@ -272,3 +272,65 @@ Response
     "userReviewLikes": []
 }
 ```
+
+***
+
+### DELETE `/reviews/{reviewId}`
+- 리뷰 삭제
+- 로그인 필요
+
+Request `X`
+
+Response
+```
+200 OK
+```
+
+***
+
+### GET `/reviews/{reviewId}/like`
+- 좋아요 상태 체크
+- 로그인 필요
+
+Request `X`
+
+Response
+
+```
+200 OK
+```
+```
+{
+    "likeStatus": false // or true
+}
+```
+
+***
+
+### POST `/reviews/{reviewId}/like`
+- 좋아요
+- 로그인 필요
+
+Request `X`
+
+Response
+
+```
+200 OK
+```
+
+***
+
+### DELETE `/reviews/{reviewId}/like`
+- 좋아요 해제
+- 로그인 필요
+
+Request `X`
+
+Response
+
+```
+200 OK
+```
+
+***
