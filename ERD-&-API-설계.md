@@ -1,7 +1,9 @@
-## ERD
+## 📌 ERD
+![QuickDBD-export](https://user-images.githubusercontent.com/64389162/145237600-772b0fa5-4db9-4c96-8db6-00626da38006.png)
 
+***
 
-## API 설계
+## 📌 API 설계
 
 ### POST `/signin`
 - 로그인 <br>
