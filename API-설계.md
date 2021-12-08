@@ -81,8 +81,8 @@ Request
 
 `content-type: form-data`
 ```
-nickname: "nickname"
-profileImgUrl: file
+nickname: "nickname" // required X
+profileImgUrl: file  // required X
 ```
 
 Response
