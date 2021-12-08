@@ -160,7 +160,7 @@ review_data: {
                   "place": "test2",
                   "review": "test2"
               } // required, Blob(application/json)
-review_img: file // required X, multipartform
+review_img: file // required X, multipart/form-data
 ```
 
 Response
@@ -188,5 +188,87 @@ Response
     },
     "comments": null,
     "userReviewLikes": null
+}
+```
+
+***
+
+### PUT `/reviews/{reviewId}`
+- 리뷰 수정
+- 로그인 필요 <br>
+
+Request
+
+`content-type: form-data`
+```
+review_data: {
+                  "title": "test2",
+                  "place": "test2",
+                  "review": "test2"
+              } // required, Blob(application/json)
+review_img: file // required X, multipart/form-data
+```
+
+Response
+
+```
+200 OK
+```
+```
+{
+    "createdAt": "2021-12-08T22:39:35.664",
+    "modifiedAt": "2021-12-08T22:43:14.302",
+    "id": 27,
+    "title": "수정된 제목",
+    "place": "수정된 장소",
+    "review": "수정된 내용",
+    "reviewImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/reviewImg/a62d26c6-b2b6-4442-a108-5a6f92695c62testimg.jpeg",
+    "likeCnt": 0,
+    "user": {
+        "createdAt": "2021-12-08T15:15:25.399",
+        "modifiedAt": "2021-12-08T21:36:40.149",
+        "id": 1,
+        "username": "testuser",
+        "nickname": "hello",
+        "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+    },
+    "comments": [],
+    "userReviewLikes": []
+}
+```
+
+***
+
+### GET `/reviews/{reviewId}`
+- 리뷰 조회
+
+Request
+`X`
+
+Response
+
+```
+200 OK
+```
+```
+{
+    "createdAt": "2021-12-08T22:39:35.664",
+    "modifiedAt": "2021-12-08T22:43:14.302",
+    "id": 27,
+    "title": "수정된 제목",
+    "place": "수정된 장소",
+    "review": "수정된 내용",
+    "reviewImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/reviewImg/a62d26c6-b2b6-4442-a108-5a6f92695c62testimg.jpeg",
+    "likeCnt": 0,
+    "user": {
+        "createdAt": "2021-12-08T15:15:25.399",
+        "modifiedAt": "2021-12-08T21:36:40.149",
+        "id": 1,
+        "username": "testuser",
+        "nickname": "hello",
+        "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+    },
+    "comments": [],
+    "userReviewLikes": []
 }
 ```
