@@ -30,7 +30,8 @@ Response
         "mlevel": 6,
         "sigungucode": 23,
         "firstimage": "http://tong.visitkorea.or.kr/cms/resource/69/1568069_image2_1.jpg"
-    } 
+    },
+    ... 
 }
 ```
 
