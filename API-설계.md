@@ -447,3 +447,15 @@ Response
 ```
 200 OK
 ```
+
+***
+
+### 401 Error
+```
+{
+    "timestamp": "2021-12-08T15:38:39.979+00:00",
+    "status": 401,
+    "error": "Unauthorized",
+    "path": "/reviews/38/comments/44"
+}
+```
