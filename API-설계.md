@@ -144,3 +144,49 @@ Response
     ...
 ]
 ```
+
+***
+
+### POST `/review`
+- 리뷰 작성
+- 로그인 필요 <br>
+
+Request
+
+`content-type: form-data`
+```
+review_data: {
+                  "title": "test2",
+                  "place": "test2",
+                  "review": "test2"
+              } // required, Blob(application/json)
+review_img: file // required X, multipartform
+```
+
+Response
+
+```
+200 OK
+```
+```
+{
+    "createdAt": "2021-12-08T22:27:04.641",
+    "modifiedAt": "2021-12-08T22:27:04.641",
+    "id": 25,
+    "title": "여행을 떠나요",
+    "place": "여수",
+    "review": "여수밤바다 들으며 갑시다",
+    "reviewImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/reviewImg/3786c7f2-9bed-4966-b0c9-573261270f53ERD.png",
+    "likeCnt": 0,
+    "user": {
+        "createdAt": "2021-12-08T15:15:25.399",
+        "modifiedAt": "2021-12-08T21:36:40.149",
+        "id": 1,
+        "username": "testuser",
+        "nickname": "hello",
+        "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+    },
+    "comments": null,
+    "userReviewLikes": null
+}
+```
