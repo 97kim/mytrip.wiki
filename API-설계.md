@@ -1,4 +1,6 @@
 ### POST `/signin`
+- 로그인 <br>
+
 Request
 
 ```
@@ -22,6 +24,8 @@ Response
 ***
 
 ### POST `/signup`
+- 회원가입 <br>
+
 Request
 
 ```
@@ -37,7 +41,7 @@ Response
 ```
 {
     "token": "HEADER.PAYLOAD.VERIFY SIGNATURE",
-    "username": "testuser"
+    "username": "newuser"
 }
 ```
 
