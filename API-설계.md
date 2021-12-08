@@ -72,7 +72,8 @@ Response
 ```
 
 ### POST `/profile`
-- 프로필 설정 <br>
+- 프로필 설정
+- 로그인 필요 <br>
 
 Request
 
@@ -83,6 +84,10 @@ profileImgUrl: file
 ```
 
 Response
+
+```
+200 OK
+```
 ```
 {
     "createdAt": "2021-12-08T15:15:25.399",
