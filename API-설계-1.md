@@ -9,8 +9,8 @@ Response
 200 OK
 ```
 ```
-{
-   {
+[
+    {
         "readcount": 23225,
         "addr1": "서울특별시 종로구 궁정동 55-5",
         "contentid": 1603543,
@@ -32,7 +32,7 @@ Response
         "firstimage": "http://tong.visitkorea.or.kr/cms/resource/69/1568069_image2_1.jpg"
     },
     ... 
-}
+]
 ```
 
 ***
