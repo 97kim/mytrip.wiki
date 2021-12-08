@@ -1,4 +1,4 @@
-### POST `/nearspot`
+### GET `/nearspots?lat={lat}&lng={lng}`
 - 내 위치 좌표 요청 <br>
 
 Request
@@ -47,7 +47,7 @@ Response
 
 ***
 
-### GET `/nearspot/{contentId}`
+### GET `/nearspots/{contentId}`
 - 근처 여행지 상세데이터 조회 <br>
 
 Request
@@ -71,8 +71,31 @@ Response
 
 ***
 
-### POST `/weather`
-- 근처 여행지 날씨 기능 <br>
+### POST `/nearspots/{contentId}/bookmark`
+- 근처 여행지 즐겨찾기 <br>
+
+Request
+
+```
+{
+   
+}
+```
+
+Response
+
+```
+200 OK
+```
+```
+{
+    
+}
+```
+
+***
+### DELETE `/nearspots/{contentId}/bookmark`
+- 근처 여행지 즐겨찾기 해제 <br>
 
 Request
 
@@ -95,31 +118,7 @@ Response
 
 ***
 
-### GET `/nearspot/bookmark`
-- 근처 여행지 즐겨찾기 기능 <br>
-
-Request
-
-```
-{
-   
-}
-```
-
-Response
-
-```
-200 OK
-```
-```
-{
-    
-}
-```
-
-***
-
-### GET `/nearspot/bookmark/{contentId}`
+### GET `/nearspots/{contentId}/bookmark`
 - 근처 여행지 즐겨찾기 여부 확인 <br>
 
 Request
@@ -143,7 +142,7 @@ Response
 
 ***
 
-### GET `/theme`
+### GET `/themes`
 - 테마별 인기 여행지 요청 <br>
 
 Request
@@ -191,7 +190,7 @@ Response
 
 ***
 
-### GET `/theme/{contentId}`
+### GET `/themes/{contentId}`
 - 테마별 인기 여행지 상세데이터 조회 <br>
 
 Request
@@ -215,8 +214,8 @@ Response
 
 ***
 
-### POST `/weather`
-- 테마별 인기 여행지 날씨 기능 <br>
+### POST `/themes/{contentId}/bookmark`
+- 테마별 인기 여행지 즐겨찾기 <br>
 
 Request
 
@@ -238,9 +237,8 @@ Response
 ```
 
 ***
-
-### POST `/theme/bookmark`
-- 테마별 인기 여행지 즐겨찾기 기능 <br>
+### DELETE `/themes/{contentId}/bookmark`
+- 테마별 인기 여행지 즐겨찾기 해제 <br>
 
 Request
 
@@ -262,8 +260,7 @@ Response
 ```
 
 ***
-
-### GET `/theme/bookmark/{contentId}`
+### GET `/themes/{contentId}/bookmark`
 - 테마별 인기 여행지 즐겨찾기 여부 확인 <br>
 
 Request
