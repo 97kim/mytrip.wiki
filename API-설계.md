@@ -5,8 +5,8 @@ Request
 
 ```
 {
-    "username": "testuser", // string
-    "password": "test123"   // string
+    "username": "testuser", // required
+    "password": "test123"   // required
 }
 ```
 
@@ -31,8 +31,8 @@ Request
 
 ```
 {
-    "username": "newuser",
-    "password": "new123"
+    "username": "newuser", // required
+    "password": "new123"   // required
 }
 ```
 Response
@@ -56,11 +56,12 @@ Request
 
 ```
 {
-    "username": "testuser"
+    "username": "testuser" // required
 }
 ```
 
 Response
+
 ```
 200 OK
 ```
@@ -70,3 +71,25 @@ Response
 }
 ```
 
+### POST `/profile`
+- 프로필 설정 <br>
+
+Request
+
+`content-type: form-data`
+```
+nickname: "nickname"
+profileImgUrl: file
+```
+
+Response
+```
+{
+    "createdAt": "2021-12-08T15:15:25.399",
+    "modifiedAt": "2021-12-08T21:36:40.149",
+    "id": 1,
+    "username": "testuser",
+    "nickname": "hello",
+    "profileImgUrl": "https://dk9q1cr2zzfmc.cloudfront.net/profile/807657cf-126e-4253-a39d-192aff1b9744default.jpg"
+}
+```
