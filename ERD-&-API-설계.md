@@ -27,7 +27,7 @@ Request
 {
     "username": "testuser", // required
     "password": "test123",  // required
-    "loginCheck": "signin"  // required, signin(로그인), signup(회원가입)
+    "loginCheck": "signin"  // required [signin(로그인), signup(회원가입)]
 }
 ```
 
@@ -147,8 +147,8 @@ Request
 {
     "lat_give": "37.58549382575489",  // required
     "lng_give": "126.97004739512613", // required
-    "type_give": "trip",              // required (trip, food, accommodation, festival)
-    "quantity_give": "15"             // required (15, 20, 25, 30)
+    "type_give": "trip",              // required [trip(여행), food(음식), accommodation(숙소), festival(축제)]
+    "quantity_give": "15"             // required [15, 20, 25, 30]
 }
 ```
 
