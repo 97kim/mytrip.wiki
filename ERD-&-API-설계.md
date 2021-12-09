@@ -123,7 +123,7 @@ Response
 ***
 
 ### GET `/nearspots?lat={lat}&lng={lng}`
-- 위치 기반 근처 여행지 조회 <br>
+- 위치 기반 근처 여행지 리스트 조회 <br>
 
 Request X
 
@@ -247,8 +247,8 @@ Response
 ***
 
 ### POST `/nearspots/{contentId}/bookmark`
-- 근처 여행지 즐겨찾기 <br>
-
+- 근처 여행지 즐겨찾기
+- 로그인 필요 <br>
 Request
 
 ```
@@ -268,7 +268,8 @@ Response
 ***
 
 ### DELETE `/nearspots/{contentId}/bookmark`
-- 근처 여행지 즐겨찾기 해제 <br>
+- 근처 여행지 즐겨찾기 해제
+- 로그인 필요 <br>
 
 Request `X`
 
@@ -281,7 +282,8 @@ Response
 ***
 
 ### GET `/nearspots/{contentId}/bookmark`
-- 근처 여행지 즐겨찾기 여부 확인 <br>
+- 근처 여행지 즐겨찾기 여부 확인
+- 로그인 필요 <br>
 
 Request `X`
 
@@ -298,7 +300,7 @@ Response
 
 ***
 ### GET `/themes`
-- 테마별 인기 여행지 조회 <br>
+- 테마별 인기 여행지 리스트 조회 <br>
 
 Request X
 
@@ -431,7 +433,8 @@ Response
 ***
 
 ### POST `/themes/{contentId}/bookmark`
-- 테마별 인기 여행지 즐겨찾기 <br>
+- 테마별 인기 여행지 즐겨찾기
+- 로그인 필요 <br>
 
 Request
 
@@ -450,7 +453,8 @@ Response
 
 ***
 ### DELETE `/themes/{contentId}/bookmark`
-- 테마별 인기 여행지 즐겨찾기 해제 <br>
+- 테마별 인기 여행지 즐겨찾기 해제
+- 로그인 필요 <br>
 
 Request X
 
@@ -462,7 +466,8 @@ Response
 
 ***
 ### GET `/themes/{contentId}/bookmark`
-- 테마별 인기 여행지 즐겨찾기 여부 확인 <br>
+- 테마별 인기 여행지 즐겨찾기 여부 확인
+- 로그인 필요 <br>
 
 Request X
 
