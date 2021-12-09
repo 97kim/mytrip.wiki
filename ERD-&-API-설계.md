@@ -298,7 +298,7 @@ Response
 
 ***
 ### GET `/themes`
-- 테마별 인기 여행지 요청 <br>
+- 테마별 인기 여행지 조회 <br>
 
 Request X
 
@@ -356,7 +356,7 @@ Response
 ***
 
 ### POST `/themes`
-- 테마별 인기 여행지 리스트 필터 <br>
+- 테마별 인기 여행지 리스트 필터 적용 <br>
 
 Request
 
