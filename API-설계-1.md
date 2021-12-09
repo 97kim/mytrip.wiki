@@ -44,10 +44,10 @@ Request
 
 ```
 {
-    "lat_give": "37.58549382575489",
-    "lng_give": "126.97004739512613",
-    "type_give": "trip", // trip, food, accommodation, festival
-    "quantity_give": "15" // 15, 20, 25, 30
+    "lat_give": "37.58549382575489",  // required
+    "lng_give": "126.97004739512613", // required
+    "type_give": "trip",              // required (trip, food, accommodation, festival)
+    "quantity_give": "15"             // required (15, 20, 25, 30)
 }
 ```
 
