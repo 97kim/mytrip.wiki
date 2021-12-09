@@ -5,6 +5,18 @@
 
 ## 📌 API 설계
 
+### 401 Error
+```
+{
+    "timestamp": "2021-12-08T15:38:39.979+00:00",
+    "status": 401,
+    "error": "Unauthorized",
+    "path": "/reviews/38/comments/44" // 에러 발생한 경로
+}
+```
+
+***
+
 ### POST `/signin`
 - 로그인 <br>
 
@@ -632,13 +644,3 @@ Response
 ```
 
 ***
-
-### 401 Error
-```
-{
-    "timestamp": "2021-12-08T15:38:39.979+00:00",
-    "status": 401,
-    "error": "Unauthorized",
-    "path": "/reviews/38/comments/44" // 에러 발생한 경로
-}
-```
