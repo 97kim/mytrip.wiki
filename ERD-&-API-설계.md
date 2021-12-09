@@ -17,7 +17,7 @@
 
 ***
 
-### POST `/signin`
+### POST `/login`
 - 로그인 <br>
 
 Request
@@ -25,7 +25,8 @@ Request
 ```
 {
     "username": "testuser", // required
-    "password": "test123"   // required
+    "password": "test123",  // required
+    "loginCheck": "signin"  // required
 }
 ```
 
@@ -51,7 +52,8 @@ Request
 ```
 {
     "username": "newuser", // required
-    "password": "new123"   // required
+    "password": "new123",  // required
+    "loginCheck": "signup"   // required
 }
 ```
 Response
