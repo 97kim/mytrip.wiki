@@ -18,7 +18,8 @@
 ***
 
 ### POST `/login`
-- 로그인 <br>
+- 로그인
+- 회원가입 <br>
 
 Request
 
@@ -26,7 +27,7 @@ Request
 {
     "username": "testuser", // required
     "password": "test123",  // required
-    "loginCheck": "signin"  // required
+    "loginCheck": "signin"  // required, signin(로그인), signup(회원가입)
 }
 ```
 
@@ -39,32 +40,6 @@ Response
 {
     "token": "HEADER.PAYLOAD.VERIFY SIGNATURE",
     "username": "testuser"
-}
-```
-
-***
-
-### POST `/signup`
-- 회원가입 <br>
-
-Request
-
-```
-{
-    "username": "newuser", // required
-    "password": "new123",  // required
-    "loginCheck": "signup"   // required
-}
-```
-Response
-
-```
-200 OK
-```
-```
-{
-    "token": "HEADER.PAYLOAD.VERIFY SIGNATURE",
-    "username": "newuser"
 }
 ```
 
