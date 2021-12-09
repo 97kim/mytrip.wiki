@@ -1,5 +1,5 @@
 ### GET `/nearspots?lat={lat}&lng={lng}`
-- 내 위치 좌표 요청 <br>
+- 위치 기반 근처 여행지 조회 <br>
 
 Request X
 
@@ -38,7 +38,7 @@ Response
 ***
 
 ### POST `/nearspots`
-- 근처 여행지 리스트 필터 <br>
+- 위치 기반 근처 여행지 필터 적용<br>
 
 Request
 
